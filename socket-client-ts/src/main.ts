@@ -118,6 +118,17 @@ socket.on("recibir-mensaje", (payload: any) => {
 
   ulMessages.appendChild(li);
 });
+
+// socket.on("mensaje-bienvenida", (payload: any) => {
+//   const fecha = new Date(payload.fecha).toLocaleDateString("es-ES");
+//   const li = document.createElement("li");
+
+//   li.textContent = `[${payload.id}] ${fecha}: ${payload.msg}`;
+
+//   ulMessages.appendChild(li);
+// });
+
+
 // -------- Recibir mensajes ----------
 // socket.on("recibir-mensaje", (payload: any) => {
 //   const fecha = new Date(payload.fecha).toLocaleDateString("es-ES");

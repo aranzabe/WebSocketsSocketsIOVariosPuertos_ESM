@@ -3,8 +3,8 @@ import kleur from 'kleur';
 export const socketController = (socket,io) => {
     //Con este bloque probamos a cargar la url en un navegador: http://localhost:9090/
     console.log(kleur.yellow().bold("Cliente conectado:"), socket.id);
-
-
+    const salaPorDefecto = "Aldeanos"; // Nombre de la sala a la que quieres unirte
+    socket.join(salaPorDefecto);
     // io.on("connection", (socket) => {
     // socket.emit("mensaje-bienvenida", {
     //     msg: "Bienvenido!",
